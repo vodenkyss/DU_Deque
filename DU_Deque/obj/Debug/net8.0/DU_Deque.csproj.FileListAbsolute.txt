@@ -1,0 +1,14 @@
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\bin\Debug\net8.0\DU_Deque.exe
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\bin\Debug\net8.0\DU_Deque.deps.json
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\bin\Debug\net8.0\DU_Deque.runtimeconfig.json
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\bin\Debug\net8.0\DU_Deque.dll
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\bin\Debug\net8.0\DU_Deque.pdb
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\obj\Debug\net8.0\DU_Deque.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\obj\Debug\net8.0\DU_Deque.AssemblyInfoInputs.cache
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\obj\Debug\net8.0\DU_Deque.AssemblyInfo.cs
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\obj\Debug\net8.0\DU_Deque.csproj.CoreCompileInputs.cache
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\obj\Debug\net8.0\DU_Deque.dll
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\obj\Debug\net8.0\refint\DU_Deque.dll
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\obj\Debug\net8.0\DU_Deque.pdb
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\obj\Debug\net8.0\DU_Deque.genruntimeconfig.cache
+C:\Users\Pc\source\repos\DU_Deque\DU_Deque\obj\Debug\net8.0\ref\DU_Deque.dll
